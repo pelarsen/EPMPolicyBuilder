@@ -10,14 +10,14 @@
 
   <Identity
     Name="EPMPolicyBuilder"
-    Publisher="CN=AppPublisher"
+    Publisher="CN=Endvanta, O=Endvanta, L=Odense, S=South Denmark, C=DK, PostalCode=5210"
     Version="1.0.0.0" />
 
   <mp:PhoneIdentity PhoneProductId="0693EA8D-9AAB-49FD-A529-03DD814F94E0" PhonePublisherId="00000000-0000-0000-0000-000000000000"/>
 
   <Properties>
     <DisplayName>EPMPolicyBuilder</DisplayName>
-    <PublisherDisplayName>AppPublisher</PublisherDisplayName>
+    <PublisherDisplayName>Endvanta</PublisherDisplayName>
     <Logo>Assets\StoreLogo.png</Logo>
   </Properties>
 
